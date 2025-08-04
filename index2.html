@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color:blue;
+            padding: 20px;
+            text-align: center;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px;
+            background-color: #0073e6;
+            color: white;
+        }
+        .hero img {
+            width: 150px;
+            border-radius: 50%;
+            margin-top: 20px;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+        .projects-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .project-item {
+            flex: 1;
+            padding: 15px;
+            background: #eee;
+            border-radius: 8px;
+        }
+        .resume a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 15px;
+            background: #0073e6;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #333;
+            color: white;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Hello!</h2>
+        <h1>I'm Hema Latha </h1>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="home" class="hero">
+        <h2>Welcome to My Portfolio</h2>
+        <p>I'm a passionate web developer skilled in HTML & CSS.</p>
+        <img src="hema.png"height="200" alt="Profile Picture">
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a highly passionate and motivated web developer with a strong foundation in HTML, CSS, and responsive design. With an eye for detail and a love for creating visually appealing and user-friendly websites, I strive to bring ideas to life through clean and efficient code.</p>
+        <p>My journey in web development started with a deep curiosity for how the digital world works. Over time, I honed my skills by working on various projects that challenged me to think creatively and solve problems effectively.</p>
+        <p>Beyond coding, I am an avid learner who enjoys exploring new technologies and enhancing my skill set. I believe in continuous growth and always look forward to opportunities where I can contribute, learn, and collaborate with like-minded professionals.</p>
+    </section>
+    
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="projects-container">
+            <div class="project-item">
+                <h3>Campus Drive Eligibility Checker</h3>
+                <p>A web application designed to help students check their eligibility for campus placement drives based on academic performance, skills, and company-specific criteria. This project ensures that students can efficiently assess their chances for recruitment opportunities.</p>
+            </div>
+            <div class="project-item">
+                <h3>Slow Learners Monitoring System</h3>
+                <p>A system that helps identify students who may need additional academic support. It analyzes midterm and assignment marks to determine areas where students struggle and provides recommendations to improve their performance.</p>
+            </div>
+            <div class="project-item">
+                <h3>Personal Website </h3>
+                <p>A professional portfolio website showcasing my skills, projects, and resume. This website is designed to be visually appealing, responsive, and user-friendly to highlight my expertise in web development.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="resume" class="resume">
+        <h2>Resume</h2>
+        <h3>Education</h3>
+        <p>Vigna's Lara Institute of Technology and Science</p>
+        <h3>Skills</h3>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>Problem solving in Java</li>
+            <li>Artificial Intellgence</li>
+            <li>Machine Learning</li>
+        </ul>
+        <h3>Certifications</h3>
+        <ul>
+            <li>Programming in Java - NPTEL</li>
+            <li>Artificial Intelligence - NPTEL</li>
+            <li>Basics of Python Programming - Cisco</li>
+            <li>Introduction to Cyber Security - Cisco</li>
+        </ul>
+        <a href="resume.pdf" download>Download Resume</a>
+    </section>
+    
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: hemalathabolla198@gmail.com</p>
+        <a href="https://www.linkedin.com/in/hemalatha-bolla-8a9a42329"> LinkedIn</a>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 HemaLatha. All rights reserved.</p>
+    </footer>
+</body>
+</html>
